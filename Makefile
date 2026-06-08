@@ -2,7 +2,7 @@
 all: build lib
 
 build:
-	clj -m figwheel.main -O advanced -bo build
+	clojure -m figwheel.main -O advanced -bo build
 	chmod +x bin/cache-clean.js
 
 lib:
